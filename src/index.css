@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FFD166;
+  --color-secondary: #118AB2;
+  --color-accent: #EF476F;
+  --color-background: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-text: #073B4C;
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+  }
+}
+
+/* Markdown styling */
+.prose p {
+  margin-bottom: 1em;
+}
+.prose h1, .prose h2, .prose h3 {
+  font-weight: bold;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
